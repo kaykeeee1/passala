@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-gray-100 text-gray-900;
+    overscroll-behavior: none;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  .dark body {
+    @apply bg-slate-950 text-slate-100;
+  }
+
+  .dark .bg-white {
+    background-color: #0f172a !important;
+  }
+
+  .dark .bg-gray-50 {
+    background-color: #111827 !important;
+  }
+
+  .dark .bg-orange-50 {
+    background-color: #78350f !important;
+  }
+
+  .dark .border-gray-100 {
+    border-color: #334155 !important;
+  }
+
+  .dark .border-gray-200 {
+    border-color: #475569 !important;
+  }
+
+  .dark .text-gray-900 {
+    color: #f8fafc !important;
+  }
+
+  .dark .text-gray-700,
+  .dark .text-gray-600,
+  .dark .text-gray-500,
+  .dark .text-gray-400 {
+    color: #94a3b8 !important;
+  }
+
+  .dark .bg-white\/20 {
+    background-color: rgba(255, 255, 255, 0.16) !important;
+  }
+}
